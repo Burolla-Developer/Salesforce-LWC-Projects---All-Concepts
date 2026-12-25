@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Opportunity Sorting">
+           <!-- Search input field -->
+         <lightning-input label="Search" value={searchKey} onchange={handleSearch}></lightning-input>
+              <template if:true={opps}>
+                   <lightning-datatable
+                     key-field="id"
+                      data={opps}
+                     columns={columns}
+                     onrowaction={handleRowAction}
+                     sorted-by={sortedBy}
+                     sorted-direction={sortedDirection}
+                     onsort={handleSort}></lightning-datatable>
+          
+        </template>
+        <template if:true={error}>
+            <p>Error: {error}</p>
+        </template>
+    </lightning-card>
+</template>

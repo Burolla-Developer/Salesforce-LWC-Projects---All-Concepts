@@ -1,0 +1,9 @@
+<template>
+    <lightning-card title="Child Component" icon-name="custom:custom14">
+        <div class="slds-m-around_medium">
+            <p>Child Component</p>
+            <p>{messageFromChild}</p>
+          <c-grand-child-comp  onsendmessage={handleMessage}></c-grand-child-comp>
+    </div>
+    </lightning-card>
+</template>

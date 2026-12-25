@@ -1,0 +1,13 @@
+<template>
+    <div style="height:200px">
+    <lightning-datatable key-field="Id"
+            data={accounts}
+            columns={columns}
+            enable-infinite-loading={isInfiniteLoading}
+            onloadmore={loadMoreData}
+            is-loading={isLoading}
+            hide-checkbox-column="true"
+            show-row-number-column="true">
+    </lightning-datatable> 
+</div>
+</template>

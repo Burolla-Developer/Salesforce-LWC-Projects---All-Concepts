@@ -1,0 +1,19 @@
+<template>
+   
+      
+        <lightning-card>
+            <template if:true={data}>
+          <H2>Data Table</H2>
+              <lightning-data-table
+                  data={data}
+                  columns={columns}
+                  key-field="id"
+               >
+
+          </lightning-data-table>
+        </template>
+       </lightning-card>
+    
+   
+    
+</template>

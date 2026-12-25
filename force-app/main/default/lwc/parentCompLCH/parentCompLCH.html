@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Parent ild Life Cycle hooks">
+    <div>
+        <lightning-button label="Click Me" onclick={handleClick}></lightning-button>
+        <template if:true={showChild}>
+        <lightning-card title="Child Component" icon-name="custom:custom14">
+            <div class="slds-m-around_medium">
+                <c-child-comp-lch></c-child-comp-lch>
+            </div>
+        </lightning-card>
+        </template>
+    </div>
+    </lightning-card>
+</template>

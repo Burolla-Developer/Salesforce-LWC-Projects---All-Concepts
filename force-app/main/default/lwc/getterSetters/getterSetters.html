@@ -1,0 +1,15 @@
+<template>
+    <lightning-card title="Getters and Setters">
+        <lightning-input label="EnterName" onchange={handleNameChange}>
+        </lightning-input>
+        <lightning-input label="EnterAge" onchange={AgeHandler}>
+        </lightning-input>
+        <lightning-button label="Update" onclick={updateDetails}></lightning-button>
+        <p>Age is : {Age}</p>
+        <template if:true = {errorMessage}>
+            <p>{errorMessage}</p>
+        </template>
+       
+    </lightning-card>
+
+</template>

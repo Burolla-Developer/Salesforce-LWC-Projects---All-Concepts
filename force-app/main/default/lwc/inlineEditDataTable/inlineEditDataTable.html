@@ -1,0 +1,20 @@
+<template>
+    <lightning-card title="Related Contacts">
+        <template if:true={contacts.data}>
+            <lightning-datatable
+                key-field="Id"
+                data={contacts}
+                columns={columns}
+                onsave={handleSave}
+                draft-values={updateDraftValues}
+                sorted-by={sortedBy}
+                sorted-direction={sortedDirection}
+                onsort={handleSort}>
+            </lightning-datatable>
+          
+        </template>
+        <template if:true={error}>
+            <p>Error: {error}</p>
+        </template>
+    </lightning-card>
+</template>

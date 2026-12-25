@@ -1,0 +1,9 @@
+<template>
+    <lightning-card title="Grand Parent Component" icon-name="custom:custom14">
+        <div class="slds-m-around_medium">
+            <p>Grand Parent Component</p>
+            <p>{MessageFromGrand}</p>
+            <c-child-comp-for-event-notify onsendmessage={handleMessage}></c-child-comp-for-event-notify>
+        </div>  
+    </lightning-card>  
+</template>
