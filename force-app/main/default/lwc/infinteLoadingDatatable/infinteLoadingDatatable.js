@@ -39,7 +39,7 @@ export default class LazyLoadingLWCDemo extends LightningElement {
           
     }
       catch(error){
-        console.log('error', error);
+        console.log('error is', error);
 
     } finally{
             this.isLoading = false;
